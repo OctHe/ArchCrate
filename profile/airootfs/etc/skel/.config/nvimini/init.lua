@@ -23,6 +23,18 @@ if vim.fn.has("nvim-0.10") == 1 then
   opt.smoothscroll = true
 end
 
+-- Keep backup and undo files out of the working tree.
+-- They live under the XDG cache/state directories instead.
+local backup_dir = vim.fn.stdpath("cache") .. "/backup"
+local undo_dir = vim.fn.stdpath("state") .. "/undo"
+for _, dir in ipairs({ backup_dir, undo_dir }) do
+  if vim.fn.isdirectory(dir) == 0 then
+    vim.fn.mkdir(dir, "p")
+  end
+end
+opt.backupdir = backup_dir
+opt.undodir = undo_dir
+
 -- Keymapping
 local keymap = vim.keymap
 keymap.set({ "i", "n" }, "<esc>", "<cmd>noh<cr><esc>", { desc = "Escape and clear hlsearch" })
