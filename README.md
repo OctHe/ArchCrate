@@ -110,8 +110,8 @@ not a minimal list:
 
 ```text
 releng defaults: 128 packages
-[added]:          30 packages
-total:           158 packages
+[added]:          32 packages
+total:           160 packages
 ```
 
 The packages marked `[added]` at the end of the file:
@@ -131,6 +131,7 @@ neovim
 yazi
 cmake
 make
+sccache
 bazel
 gcc
 clang
@@ -140,6 +141,7 @@ luarocks
 ipython
 python-pip
 rust
+bear
 pyright
 lua-language-server
 stylua
@@ -300,11 +302,13 @@ yazi --version
 lazygit --version
 cmake --version
 make --version
+sccache --version
 bazel --version
 g++ --version
 clang --version
 clangd --version
 clang-format --version
+bear --version
 lldb --version
 cgdb --version
 luarocks --version

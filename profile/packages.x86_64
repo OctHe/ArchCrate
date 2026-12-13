@@ -155,6 +155,8 @@ yazi
 # [note] clangd, clang-tidy, and clang-format are provided by the clang package.
 cmake
 make
+# [note] sccache caches compiler output for make-based builds.
+sccache
 bazel
 gcc
 clang
@@ -173,7 +175,9 @@ python-pip
 rust
 
 # [added] Language servers and formatters
+# [note] bear generates compile_commands.json for clangd.
 # [note] the black command comes from the python-black package.
+bear
 pyright
 lua-language-server
 stylua
