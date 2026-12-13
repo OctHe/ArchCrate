@@ -152,7 +152,7 @@ yazi
 
 # [added] Build toolchains
 # [note] g++ is provided by the gcc package.
-# [note] clangd and clang-format are provided by the clang package.
+# [note] clangd, clang-tidy, and clang-format are provided by the clang package.
 cmake
 make
 bazel
@@ -160,6 +160,9 @@ gcc
 clang
 lldb
 cgdb
+
+# [added] Lua toolchain
+luarocks
 
 # [added] Python and Rust toolchains
 # [note] the ipython3 command comes from the ipython package.

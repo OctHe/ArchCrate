@@ -110,8 +110,8 @@ not a minimal list:
 
 ```text
 releng defaults: 128 packages
-[added]:          29 packages
-total:           157 packages
+[added]:          30 packages
+total:           158 packages
 ```
 
 The packages marked `[added]` at the end of the file:
@@ -136,6 +136,7 @@ gcc
 clang
 lldb
 cgdb
+luarocks
 ipython
 python-pip
 rust
@@ -306,6 +307,7 @@ clangd --version
 clang-format --version
 lldb --version
 cgdb --version
+luarocks --version
 pyright --version
 lua-language-server --version
 stylua --version
