@@ -20,9 +20,6 @@ setopt hist_verify              # Show command with history expansion to user be
 setopt complete_in_word         # Allow completion from within a word/phrase
 setopt prompt_subst             # Make PROMPT works right
 
-# Alias
-alias ice='/usr/bin/git --git-dir=$HOME/.ice/ --work-tree=$HOME'
-
 # ls
 alias l='ls --color=always -lh'
 alias ls='ls --color=always'

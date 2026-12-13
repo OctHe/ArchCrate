@@ -110,26 +110,52 @@ not a minimal list:
 
 ```text
 releng defaults: 128 packages
-[added]:          10 packages
-total:           138 packages
+[added]:          29 packages
+total:           157 packages
 ```
 
 The packages marked `[added]` at the end of the file:
 
 ```text
 fastfetch
+btop
 fzf
 zellij
 ripgrep
+ugrep
 eza
 bat
 dust
 tree
 neovim
+yazi
+cmake
+make
+bazel
+gcc
+clang
+lldb
+cgdb
+ipython
+python-pip
+rust
+pyright
+lua-language-server
+stylua
+python-black
 git
+lazygit
+onefetch
 ```
 
 - `zsh`, `iwd`, and others are already present, so they are not added again.
+- `ipython` provides the `ipython3` command, and `python-pip` provides `pip3`.
+- `rust` provides `cargo`; `gcc` provides `g++`; `clang` provides `clangd` and
+  `clang-format`; `python-black` provides `black`.
+- `yay` is AUR-only: pacstrap cannot install it from `packages.x86_64`, so it
+  needs a separate AUR build step.
+- `mason` is the Neovim plugin `mason.nvim` (AUR), not a system package; it
+  belongs under `lua/plugins/` with lazy.nvim.
 - `git` is there for zinit / lazy.nvim / mini.nvim to fetch plugins on first
   start.
 - All default packages are kept, including `sudo`, `openssh`, `archinstall`,
@@ -260,14 +286,35 @@ sha256sum out/*.iso
 cat /etc/os-release
 echo "$SHELL"          # /usr/bin/zsh
 fastfetch
+btop --version
 fzf --version
 zellij --version
 rg --version
+ugrep --version
 eza --version
 bat --version
 dust --version
 tree --version
+yazi --version
+lazygit --version
+cmake --version
+make --version
+bazel --version
+g++ --version
+clang --version
+clangd --version
+clang-format --version
+lldb --version
+cgdb --version
+pyright --version
+lua-language-server --version
+stylua --version
+black --version
+ipython3 --version
+pip3 --version
+cargo --version
 git --version
+onefetch --version
 nvim --version
 NVIM_APPNAME=nvimini nvim --version
 ```

@@ -138,16 +138,55 @@ zsh
 # =============================================================================
 # [added] CLI tools
 fastfetch
+btop
 fzf
 zellij
 ripgrep
+ugrep
 eza
 bat
 dust
 tree
 neovim
+yazi
+
+# [added] Build toolchains
+# [note] g++ is provided by the gcc package.
+# [note] clangd and clang-format are provided by the clang package.
+cmake
+make
+bazel
+gcc
+clang
+lldb
+cgdb
+
+# [added] Python and Rust toolchains
+# [note] the ipython3 command comes from the ipython package.
+# [note] the pip3 command comes from the python-pip package.
+# [note] cargo is provided by the rust package.
+ipython
+python-pip
+rust
+
+# [added] Language servers and formatters
+# [note] the black command comes from the python-black package.
+pyright
+lua-language-server
+stylua
+python-black
+
+# [added] yay is AUR-only: pacstrap cannot install it from packages.x86_64.
+# [added] mason is the Neovim plugin mason.nvim (AUR), not a system package;
+#         install it through lua/plugins/ with lazy.nvim instead.
+# [todo] add AUR/plugin steps if these are really needed.
+# yay
+# mason.nvim
 
 # [added] git is needed by zinit / lazy.nvim / mini.nvim to fetch plugins on
 # first start.
 # [note] zsh is already in the default list, so it is not added again.
 git
+lazygit
+onefetch
+
